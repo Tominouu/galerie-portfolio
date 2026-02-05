@@ -1,29 +1,26 @@
-const grid = document.getElementById("grid");
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = lightbox.querySelector("img");
+const gallery = document.getElementById("gallery");
+const viewer = document.getElementById("viewer");
+const viewerImg = viewer.querySelector("img");
 
 fetch("images.json")
-  .then(res => res.json())
+  .then(r => r.json())
   .then(images => {
-    images.forEach(({ src, title }) => {
-      const card = document.createElement("div");
-      card.className = "card";
+    images.forEach(img => {
+      const div = document.createElement("div");
+      div.className = "photo";
 
-      const img = document.createElement("img");
-      img.src = src;
-      img.alt = title;
-      img.loading = "lazy";
+      const image = document.createElement("img");
+      image.src = img.src;
+      image.loading = "lazy";
 
-      card.appendChild(img);
-      grid.appendChild(card);
+      div.appendChild(image);
+      gallery.appendChild(div);
 
-      card.onclick = () => {
-        lightboxImg.src = src;
-        lightbox.classList.add("show");
+      div.onclick = () => {
+        viewerImg.src = img.src;
+        viewer.classList.add("show");
       };
     });
   });
 
-lightbox.onclick = () => {
-  lightbox.classList.remove("show");
-};
+viewer.onclick = () => viewer.classList.remove("show");
