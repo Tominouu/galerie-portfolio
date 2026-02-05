@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Galerie photo premium, moderne et performante." />
+    <title>Mes photos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo"></div>
+        <button class="toggle" id="themeToggle" aria-label="Toggle theme" style="display: none;">
+          <span class="toggle-dot" style="display: none;"></span>
+          <span class="toggle-label" style="display: none;">Light</span>
+        </button>
+      </nav>
+      <div class="hero-content">
+        <h1>Mes photos</h1>
+        <p class="subtitle">
+          Nikon D90 | 16-85mm | Fujifilm XM5 | 15-45mm
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="toolbar">
+        <div class="stats">
+          <span id="photoCount">0</span> photos
+        </div>
+        <div class="hint">Cliquez une photo pour l'ouvrir.</div>
+      </section>
+
+      <section class="gallery" id="gallery" aria-live="polite"></section>
+
+      <div class="loader" id="loader" aria-hidden="true">
+        <div class="spinner"></div>
+        <span>Chargement...</span>
+      </div>
+
+      <div class="empty" id="emptyState" hidden>
+        <p>Aucune image dans /images.</p>
+        <p>Ajoutez des fichiers et rechargez la page.</p>
+      </div>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        ✕
+      </button>
+      <img id="lightboxImg" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

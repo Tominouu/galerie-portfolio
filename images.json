@@ -1,0 +1,23 @@
+{
+  "items": [
+    { "src": "images/voiture-8-min.webp", "title": "Voiture 08" },
+    { "src": "images/voiture-9-min.webp", "title": "Voiture 09" },
+    { "src": "images/voiture-10-min.webp", "title": "Voiture 10" },
+    { "src": "images/voiture-11-min.webp", "title": "Voiture 11" },
+    { "src": "images/voiture-12-min.jpg", "title": "Voiture 12" },
+    { "src": "images/voiture-13-min.webp", "title": "Voiture 13" },
+    { "src": "images/voiture-14-min.webp", "title": "Voiture 14" },
+    { "src": "images/voiture-15-min.webp", "title": "Voiture 15" },
+    { "src": "images/voiture-16-min.webp", "title": "Voiture 16" },
+    { "src": "images/voiture-17-min.webp", "title": "Voiture 17" },
+    { "src": "images/voiture-18-min.webp", "title": "Voiture 18" },
+    { "src": "images/voiture-19-min.webp", "title": "Voiture 19" },
+    { "src": "images/voiture-20-min.webp", "title": "Voiture 20" },
+    { "src": "images/voiture-21-min.webp", "title": "Voiture 21" },
+    { "src": "images/voiture-22-min.webp", "title": "Voiture 22" },
+    { "src": "images/voiture-23-min.webp", "title": "Voiture 23" },
+    { "src": "images/voiture-24-min.webp", "title": "Voiture 24" },
+    { "src": "images/voiture-25-min.webp", "title": "Voiture 25" },
+    { "src": "images/voiture-26-min.webp", "title": "Voiture 26" }
+  ]
+}
